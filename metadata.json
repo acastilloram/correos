@@ -1,0 +1,5 @@
+{
+  "name": "Corrector de Correos CL",
+  "description": "Herramienta impulsada por IA para corregir y limpiar listas de correos electrónicos en Excel, optimizada para dominios chilenos (.cl) y errores tipográficos comunes.",
+  "requestFramePermissions": []
+}
